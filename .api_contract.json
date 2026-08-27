@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "method": "GET",
+      "path": "/api/wods",
+      "auth": false,
+      "purpose": "Fetch the list of daily Workouts of the Day (WODs) for display in the ticker.",
+      "request_body": "",
+      "response": "[{\"id\":1,\"title\":\"Deadlift Strength Complex\",\"date\":\"2024-07-06\",\"summary\":\"5x5 Deadlifts, 5RFT: 20 Wall Balls, 15 Burpees\"}, ...]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/events",
+      "auth": false,
+      "purpose": "Fetch upcoming community events to populate the calendar.",
+      "request_body": "",
+      "response": "[{\"id\":1,\"title\":\"Charity Throwdown\",\"date\":\"2024-07-08\",\"description\":\"In-gym team event for local charities.\"}, ...]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/gallery",
+      "auth": false,
+      "purpose": "Fetch gallery images of members and the gym for display.",
+      "request_body": "",
+      "response": "[{\"id\":1,\"url\":\"/images/gallery1.jpg\",\"caption\":\"PR Day\"}, ...]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/classes/schedule",
+      "auth": false,
+      "purpose": "Fetch class schedule with available classes and times.",
+      "request_body": "",
+      "response": "[{\"id\":1,\"name\":\"WOD\",\"times\":[\"06:00\",\"12:00\",\"18:30\"]}, ...]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/classes/pricing",
+      "auth": false,
+      "purpose": "Fetch drop-in and monthly membership pricing for display.",
+      "request_body": "",
+      "response": "{\"drop_in_price\":\"$30/class\",\"monthly_price\":\"$180/mo\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/coaches",
+      "auth": false,
+      "purpose": "Fetch certified coach profiles and bios.",
+      "request_body": "",
+      "response": "[{\"id\":1,\"name\":\"Jordan Ellis\",\"certs\":[\"L2\",\"USA Weightlifting\"],\"bio\":\"10+ years, Games athlete\"}, ...]"
+    },
+    {
+      "method": "POST",
+      "path": "/api/trials",
+      "auth": false,
+      "purpose": "Submit a new free week trial request.",
+      "request_body": "{\"name\":\"string\",\"email\":\"string\",\"phone\":\"string\",\"goal\":\"string\"}",
+      "response": "{\"success\":true,\"message\":\"Thank you for starting your free trial!\"}"
+    }
+  ]
+}

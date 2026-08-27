@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crossfit-hub-digital.preview.imagine.bo/sitemap.xml

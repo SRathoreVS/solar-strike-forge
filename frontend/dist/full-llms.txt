@@ -1,0 +1,31 @@
+# Crossfit Hub
+
+> Beverly Hills' top-rated CrossFit gym — a raw, industrial-strength training community offering a free trial week, certified coaching, daily WODs, class schedules and pricing, events, and a photo gallery of the gym floor.
+
+## Pages
+
+- [Home](https://crossfit-hub-digital.preview.imagine.bo/): Masthead hero introducing Crossfit Hub in Beverly Hills with a free-week CTA, followed by the gym floor showcase, a live WOD ticker, an events calendar, a photo gallery, class schedule and pricing, coach profiles, and a free trial signup form.
+
+    Site header navigation appears at the top of the page (Header component).
+
+    Opening masthead section: a centered wordmark reading "Crossfit Hub" beside a small red rounded-square monogram badge with the initials "CH". Below the wordmark is a dateline rule in the style of a newspaper masthead, reading today's full date (weekday, month, day, year) followed by "— Beverly Hills, CA", flanked by horizontal hairlines on either side.
+
+    Beneath the masthead sits a wide, full-bleed lead image of the industrial CrossFit gym floor in Beverly Hills, with a dark gradient overlay fading from the bottom.
+
+    Below the lead image, the primary headline reads: "Beverly Hills' Top-Rated CrossFit Gym" (with "CrossFit Gym" set in red). Underneath, the subheadline reads: "Start your free week. Concrete floors, steel plates, and a coaching staff that actually watches your form."
+
+    Hero Gym Floor section: a dedicated visual section (HeroGymFloor component) showcasing the gym's training floor and facility.
+
+    WOD Ticker section: a live, scrolling display of the day's Workout Of the Day (WODTicker component).
+
+    Events Calendar section: an upcoming schedule of gym events, classes, and competitions (EventCalendar component).
+
+    Photo Gallery section: a gallery of photos from the gym, classes, and community (PhotoGallery component).
+
+    Class Schedule and Pricing section: a breakdown of available class times alongside membership pricing tiers (ClassScheduleAndPricing component).
+
+    Coach Profiles section: introductions and credentials for the gym's certified coaching staff (CoachProfiles component).
+
+    Free Trial Form section: a signup form allowing visitors to claim their free trial week at Crossfit Hub (FreeTrialForm component).
+
+    Site footer appears at the bottom of the page (Footer component), containing closing links and business information.

@@ -1,0 +1,7 @@
+# Crossfit Hub
+
+> Beverly Hills' top-rated CrossFit gym — a raw, industrial-strength training community offering a free trial week, certified coaching, daily WODs, class schedules and pricing, events, and a photo gallery of the gym floor.
+
+## Pages
+
+- [Home](https://crossfit-hub-digital.preview.imagine.bo/): Masthead hero introducing Crossfit Hub in Beverly Hills with a free-week CTA, followed by the gym floor showcase, a live WOD (workout of the day) ticker, an events calendar, a photo gallery, class schedule and pricing, coach profiles, and a free trial signup form.

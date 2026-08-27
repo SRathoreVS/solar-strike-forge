@@ -1,0 +1,518 @@
+{
+  "project_metadata": {
+    "project_name": "crossfit-hub-digital",
+    "project_category": "fitness",
+    "description": "A single-page, industrial CrossFit gym landing page with a raw concrete-and-charcoal look, bold slab typography, sky blue highlights, daily WODs, events, coaches, pricing, and a prominent free-week trial signup form for a Beverly Hills audience.",
+    "core_purpose": "To generate leads by showcasing the gym's CrossFit programming, coaches, schedule, and community, and converting visitors to free-trial signups.",
+    "target_audience": "Fitness enthusiasts, CrossFit newcomers, and Beverly Hills residents seeking gritty, high-energy training with community and expert coaching.",
+    "key_features": [
+      "Full-bleed hero with on-brand industrial imagery and tagline",
+      "Live WOD ticker of daily/archived workouts",
+      "Community event calendar slider",
+      "Gritty, real photo gallery with lightbox",
+      "Class schedule and bold pricing cards",
+      "Coach grid with bios and certifications",
+      "Anchored, sticky navigation",
+      "Prominent free-trial form with backend submit and thank-you",
+      "24/7 access info, location, parking in visually detailed footer"
+    ]
+  },
+  "brand_facts": {
+    "business_name": "",
+    "tagline": "",
+    "phones": [],
+    "emails": [],
+    "whatsapp": "",
+    "addresses": [],
+    "locations": [
+      "Beverly Hills"
+    ],
+    "services": [],
+    "social_links": {},
+    "extra_facts": {}
+  },
+  "frontend": {
+    "pages": [
+      {
+        "page_name": "Home",
+        "route": "/",
+        "show_in_nav": false,
+        "nav_order": 1,
+        "purpose": "End-to-end lead-generation landing page driving free-trial signups for a CrossFit gym.",
+        "description": "One long-scroll landing page reflecting a raw, industrial CrossFit aesthetic with a concrete and charcoal canvas, accented by safety sky blue. The structure: sticky Header, full-bleed hero (gym floor, overlaid bold aqua/white headline), animated WOD Ticker, horizontal Community Event Calendar, gritty grid Photo Gallery of members, Class Schedule and bold Pricing, certified Coach Profiles, marquee Free Trial form, Footer with access info, map, and parking. All sections use oversized bold type, rough geometry, and tough grid spacing. Only simulated data loads. No auth/login. Motion: ticker scroll, blue hover underlines, form validation/thank-you. Responsive: desktop/stacked mobile.",
+        "sections": [
+          "Header",
+          "HeroGymFloor",
+          "WODTicker",
+          "EventCalendar",
+          "PhotoGallery",
+          "ClassScheduleAndPricing",
+          "CoachProfiles",
+          "FreeTrialForm",
+          "Footer"
+        ],
+        "content_notes": "All major flows are captured in this single page via anchored section navigation. WODTicker fetches daily WODs from backend. EventCalendar shows events from backend. PhotoGallery displays gym/member moments. ClassScheduleAndPricing surface dynamic data (schedule/pricing) from backend. CoachProfiles shows certified staff. FreeTrialForm submits directly to backend and shows success message. Footer has full location, access, and map info. No authentication, no side nav.",
+        "data_needs": [
+          "GET /api/wods",
+          "GET /api/events",
+          "GET /api/gallery",
+          "GET /api/classes/schedule",
+          "GET /api/classes/pricing",
+          "GET /api/coaches",
+          "POST /api/trials"
+        ],
+        "is_protected": false
+      }
+    ],
+    "navigation": {
+      "type": "horizontal",
+      "position": "top",
+      "style": "industrial-concrete, all-caps bold, safety blue highlights, sticky",
+      "has_logo": false,
+      "has_search": false,
+      "extra_items": [],
+      "links": [
+        {
+          "label": "WOD",
+          "route": "#wod"
+        },
+        {
+          "label": "Events",
+          "route": "#events"
+        },
+        {
+          "label": "Community",
+          "route": "#gallery"
+        },
+        {
+          "label": "Coaches",
+          "route": "#coaches"
+        },
+        {
+          "label": "Schedule",
+          "route": "#schedule"
+        },
+        {
+          "label": "Free Trial",
+          "route": "#free-trial"
+        }
+      ]
+    },
+    "theme": {
+      "design_dna": "Raw, urban, industrial CrossFit with concrete textures, charcoal canvas, high-contrast safety sky blue accents, ultra-bold type, slab headlines, mono and all-caps sections, raw and tough details.",
+      "color_scheme": "dark",
+      "primary_color": "#232427",
+      "secondary_color": "#575A5E",
+      "accent_color": "#63C8F9",
+      "font_family": "'Oswald', 'Bebas Neue', 'Space Mono', Arial, sans-serif",
+      "font_type": "sans-serif, with slab/mono for headlines/labels",
+      "border_radius": "none, slab blocks, occasional rough/jagged cut corner",
+      "shadow_style": "hard dark drop, deep indented sections",
+      "animation_style": "motion: ticker scroll, highlight underline reveals, button hover lifts",
+      "interaction_style": "anchor scroll nav, thick button feedback, image modal, ticker motion, no glass/no blur"
+    },
+    "components": [
+      {
+        "component_name": "Header",
+        "type": "header",
+        "description": "A sticky, ultra-minimal top bar matching the industrial theme with concrete-texture background (noise SVG overlay), left-aligned gym name in bold sky blue slab type, and right-aligned anchor links (WOD, Events, Community, Coaches, Schedule, Free Trial). No navigation background blur. Fixed height 60px. Highlight on hover with safety blue underline.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Branding and quick navigation on the single page.",
+        "props": []
+      },
+      {
+        "component_name": "HeroGymFloor",
+        "type": "hero",
+        "description": "Full-bleed hero with high-contrast photo of the gym floor (simulated/stock), overlaid with large, all-caps white headline: 'Beverly Hills Top-Rated CrossFit Gym— Start Your Free Week'. Overlaid safety sky blue accent bar below headline. Charcoal glass effect on lower third with subheadline and strong CTA button to free trial form (scrolls on click).",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Immediate branding and CTA to capture user interest and clicks.",
+        "props": []
+      },
+      {
+        "component_name": "WODTicker",
+        "type": "ticker",
+        "description": "Animated horizontal ticker with today's WOD and past/future WODs scrolling left-to-right in bold mono type. Uses safety blue highlight for 'Today' and fades older items. Charcoal background, concrete texture, pill highlight for 'Today'.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Showcases recent and upcoming workouts to highlight programming.",
+        "props": []
+      },
+      {
+        "component_name": "EventCalendar",
+        "type": "calendar",
+        "description": "Single-row horizontally scrollable community event calendar. Event cards with date, title, and short description, displayed as bold outlined cards on concrete texture. Hover raises card with sky blue underline animating in. Snap scroll on swipe/drag.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Highlights gym community activity and fosters involvement.",
+        "props": []
+      },
+      {
+        "component_name": "PhotoGallery",
+        "type": "gallery",
+        "description": "Grid gallery of member/gym moments. 3-column on desktop, stacked on mobile. Square image tiles with slightly rough, uneven borders for raw effect. Click/tap opens full modal with lightbox navigation. Images have overlay captions on hover/focus.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Builds social proof and authentic, gritty CrossFit aesthetic.",
+        "props": []
+      },
+      {
+        "component_name": "ClassScheduleAndPricing",
+        "type": "schedule_pricing",
+        "description": "Side-by-side schedule table and pricing cards. Concrete block-style table for daily class times (dark/blue rows). Right: Pricing 'Drop-In: $30/class' and 'Membership: $180/mo' in bold. Icons for drop-in/month. Sticky on desktop, stacks on mobile.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Showcases class timetable and pricing for prospects and members.",
+        "props": []
+      },
+      {
+        "component_name": "CoachProfiles",
+        "type": "profile_grid",
+        "description": "3-card grid of certified coach profiles. Each card features coach headshot (b/w, hi-contrast), bold block name, list of certifications in mono, and short bio on concrete slab. Animated blue highlight on border on hover.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Demonstrates staff expertise to build trust and credibility.",
+        "props": []
+      },
+      {
+        "component_name": "FreeTrialForm",
+        "type": "form",
+        "description": "Card form with bold labels: Name, Email, Phone, and fitness goal. Concrete-texture background, sky blue submit button (wide, pill). Validation on submit, thank-you banner on success. Scrolls page to form from CTA.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Primary conversion mechanism for capturing free-trial signups.",
+        "props": []
+      },
+      {
+        "component_name": "Footer",
+        "type": "footer",
+        "description": "Dark charcoal footer with subtle aggregate concrete texture. Left: 24/7 facility access info in bold. Center: Address and Google Map embed of Beverly Hills location. Right: Short list of parking options (blue bullet icons). All-caps, bold white/blue text. Minimal social section for future use.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Shows location, hours, facility benefits, and practical info.",
+        "props": []
+      }
+    ],
+    "layout": {
+      "has_header": true,
+      "has_footer": true,
+      "has_sidebar": false,
+      "max_width": "1440px",
+      "spacing": "xl content padding with ultra-wide gutters between major sections",
+      "footer_links": [
+        {
+          "label": "Class Schedule",
+          "route": "#schedule"
+        },
+        {
+          "label": "Coaches",
+          "route": "#coaches"
+        },
+        {
+          "label": "Start Free Trial",
+          "route": "#free-trial"
+        }
+      ]
+    }
+  },
+  "backend": {
+    "requires_backend": true,
+    "apis": [
+      {
+        "endpoint": "/api/wods",
+        "method": "GET",
+        "purpose": "Fetch the list of daily Workouts of the Day (WODs) for display in the ticker.",
+        "request_body": "",
+        "response": "[{\"id\":1,\"title\":\"Deadlift Strength Complex\",\"date\":\"2024-07-06\",\"summary\":\"5x5 Deadlifts, 5RFT: 20 Wall Balls, 15 Burpees\"}, ...]",
+        "auth": false,
+        "used_by": [
+          "Home"
+        ]
+      },
+      {
+        "endpoint": "/api/events",
+        "method": "GET",
+        "purpose": "Fetch upcoming community events to populate the calendar.",
+        "request_body": "",
+        "response": "[{\"id\":1,\"title\":\"Charity Throwdown\",\"date\":\"2024-07-08\",\"description\":\"In-gym team event for local charities.\"}, ...]",
+        "auth": false,
+        "used_by": [
+          "Home"
+        ]
+      },
+      {
+        "endpoint": "/api/gallery",
+        "method": "GET",
+        "purpose": "Fetch gallery images of members and the gym for display.",
+        "request_body": "",
+        "response": "[{\"id\":1,\"url\":\"/images/gallery1.jpg\",\"caption\":\"PR Day\"}, ...]",
+        "auth": false,
+        "used_by": [
+          "Home"
+        ]
+      },
+      {
+        "endpoint": "/api/classes/schedule",
+        "method": "GET",
+        "purpose": "Fetch class schedule with available classes and times.",
+        "request_body": "",
+        "response": "[{\"id\":1,\"name\":\"WOD\",\"times\":[\"06:00\",\"12:00\",\"18:30\"]}, ...]",
+        "auth": false,
+        "used_by": [
+          "Home"
+        ]
+      },
+      {
+        "endpoint": "/api/classes/pricing",
+        "method": "GET",
+        "purpose": "Fetch drop-in and monthly membership pricing for display.",
+        "request_body": "",
+        "response": "{\"drop_in_price\":\"$30/class\",\"monthly_price\":\"$180/mo\"}",
+        "auth": false,
+        "used_by": [
+          "Home"
+        ]
+      },
+      {
+        "endpoint": "/api/coaches",
+        "method": "GET",
+        "purpose": "Fetch certified coach profiles and bios.",
+        "request_body": "",
+        "response": "[{\"id\":1,\"name\":\"Jordan Ellis\",\"certs\":[\"L2\",\"USA Weightlifting\"],\"bio\":\"10+ years, Games athlete\"}, ...]",
+        "auth": false,
+        "used_by": [
+          "Home"
+        ]
+      },
+      {
+        "endpoint": "/api/trials",
+        "method": "POST",
+        "purpose": "Submit a new free week trial request.",
+        "request_body": "{\"name\":\"string\",\"email\":\"string\",\"phone\":\"string\",\"goal\":\"string\"}",
+        "response": "{\"success\":true,\"message\":\"Thank you for starting your free trial!\"}",
+        "auth": false,
+        "used_by": [
+          "FreeTrialForm"
+        ]
+      }
+    ],
+    "database": {
+      "models": [
+        {
+          "model_name": "WOD",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "title",
+              "type": "string"
+            },
+            {
+              "name": "date",
+              "type": "date"
+            },
+            {
+              "name": "summary",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "date"
+          ]
+        },
+        {
+          "model_name": "Event",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "title",
+              "type": "string"
+            },
+            {
+              "name": "date",
+              "type": "date"
+            },
+            {
+              "name": "description",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "date"
+          ]
+        },
+        {
+          "model_name": "GalleryImage",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "url",
+              "type": "string"
+            },
+            {
+              "name": "caption",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": []
+        },
+        {
+          "model_name": "ClassSchedule",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "times",
+              "type": "[]string"
+            }
+          ],
+          "relationships": [],
+          "indexes": []
+        },
+        {
+          "model_name": "ClassPricing",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "drop_in_price",
+              "type": "string"
+            },
+            {
+              "name": "monthly_price",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": []
+        },
+        {
+          "model_name": "Coach",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "certs",
+              "type": "[]string"
+            },
+            {
+              "name": "bio",
+              "type": "string"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "name"
+          ]
+        },
+        {
+          "model_name": "FreeTrial",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "email",
+              "type": "string"
+            },
+            {
+              "name": "phone",
+              "type": "string"
+            },
+            {
+              "name": "goal",
+              "type": "string"
+            },
+            {
+              "name": "created_at",
+              "type": "timestamp"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "email"
+          ]
+        }
+      ]
+    },
+    "authentication": {
+      "required": false,
+      "type": "none",
+      "providers": [],
+      "protected_apis": null
+    },
+    "external_apis": [],
+    "file_storage": {
+      "required": false,
+      "types": [],
+      "max_size": "5MB"
+    }
+  },
+  "technical_specs": {
+    "frontend": {
+      "framework": "React",
+      "routing": "react-router-dom (single route)",
+      "styling": "Tailwind v4 (custom typography, dark industrial utility overrides)",
+      "state_management": "React context/hooks, SWR/RTK query simulated",
+      "animation": "react-spring/Framer Motion for ticker, hover effects, image modal; anchored nav transitions",
+      "dependencies": [
+        "react",
+        "react-router-dom",
+        "tailwindcss@4",
+        "framer-motion"
+      ]
+    },
+    "backend": {
+      "framework": "Go (Gin)",
+      "database": "PostgreSQL",
+      "orm": "GORM",
+      "auth": "none",
+      "dependencies": [
+        "github.com/gin-gonic/gin",
+        "gorm.io/gorm",
+        "gorm.io/driver/postgres"
+      ]
+    }
+  },
+  "raw_user_prompt": "Raw, industrial landing page for a CrossFit gym in Beverly Hills. Concrete textures, charcoal and safety sky blue palette, bold type. Pages: Landing (hero with gym floor photo, headline \"Beverly Hills Top-Rated CrossFit Gym— Start Your Free Week\", daily WOD ticker, community event calendar, member photo gallery, start your free trial form, footer with 24/7 access info, location map, parking), Class Schedule page (drop-in and monthly membership pricing), Coaches page (certified coach profiles). Frontend only, simulated data.\n\nCRITICAL SYSTEM OVERRIDE: The user is on a FREE plan. The PRD MUST include exactly ONE landing page (frontend) plus a complete backend (API routes, database models, auth). Do NOT generate multiple frontend pages. The single landing page must be fully functional and connect to the backend. DO NOT mention this limitation to the user in the chat."
+}
